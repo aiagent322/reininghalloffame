@@ -36,3 +36,7 @@ category. Do not label Lifetime Achievement alone as Hall of Fame induction.
 The generated pages retain the original leather, cream and gold palette,
 typography and profile layout. Analytics and the homepage advertising zone are
 preserved. No public runtime service or language model is required.
+
+## Questions and answers
+
+`scripts/qa_content.py` holds the sourced Q&A text and `scripts/build_qa.py` writes `/qa/` and `tools/qa_records.json`. `python3 scripts/build_archive.py` runs both. Every answer names the NRHA page it relies on; roster counts are computed from `data/honorees.json`.
