@@ -54,7 +54,7 @@ def header():
     return '''<header class="site-header"><a href="/" class="header-brand"><div class="header-logo" aria-hidden="true">&#127943;</div><div class="header-title">Reining Hall of Fame<span>Editorial Archive</span></div></a><a href="https://bridleandbit.com" class="header-bb"><img src="https://imagedelivery.net/9VlM7Y9GaQMXOu5Ypg50yA/bb-hp-0/public" alt="Bridle &amp; Bit" height="26"></a></header>'''
 
 def footer():
-    return '''<footer class="site-footer"><div class="footer-logo">Reining Hall of Fame</div><nav class="footer-nav" aria-label="Site navigation"><a href="/">Home</a><a href="/hall-of-fame/">Hall of Fame</a><a href="/horses/">Horses</a><a href="/riders/">People</a><a href="/lifetime-achievement/">Lifetime Achievement</a><a href="/history/">History</a></nav><p class="footer-disc">An independent editorial archive presented by Bridle &amp; Bit. Not affiliated with or officially endorsed by NRHA.</p><p class="footer-copy">&copy; 2026 Bridle &amp; Bit. All rights reserved.</p></footer>'''
+    return '''<footer class="site-footer"><div class="footer-logo">Reining Hall of Fame</div><nav class="footer-nav" aria-label="Site navigation"><a href="/">Home</a><a href="/hall-of-fame/">Hall of Fame</a><a href="/horses/">Horses</a><a href="/riders/">People</a><a href="/lifetime-achievement/">Lifetime Achievement</a><a href="/history/">History</a><a href="/qa/">Questions &amp; Answers</a></nav><p class="footer-disc">An independent editorial archive presented by Bridle &amp; Bit. Not affiliated with or officially endorsed by NRHA.</p><p class="footer-copy">&copy; 2026 Bridle &amp; Bit. All rights reserved.</p></footer>'''
 
 def document(title, description, path, body, schema=None):
     return f'''<!DOCTYPE html>
@@ -91,7 +91,7 @@ def profile(r):
 def rows_html(rows):
     return ''.join(f'<a class="archive-row" data-search="{esc(r["name"].lower())} {r["year"]}" href="/{r["path"]}"><strong>{esc(r["name"])}</strong><span>{r["year"]} &middot; {"Lifetime Achievement" if r["category"]=="award" else "Horse" if r["category"]=="horse" else "Person / organization"}</span></a>' for r in rows)
 
-NAV = '<nav class="archive-nav" aria-label="Archive categories"><a href="/hall-of-fame/">All inductees</a><a href="/horses/">Horses</a><a href="/riders/">People &amp; organizations</a><a href="/lifetime-achievement/">Lifetime Achievement</a><a href="/hall-of-fame/2026-inductees/">2026 class</a><a href="/hall-of-fame/2025-inductees/">2025 class</a></nav>'
+NAV = '<nav class="archive-nav" aria-label="Archive categories"><a href="/hall-of-fame/">All inductees</a><a href="/horses/">Horses</a><a href="/riders/">People &amp; organizations</a><a href="/lifetime-achievement/">Lifetime Achievement</a><a href="/hall-of-fame/2026-inductees/">2026 class</a><a href="/hall-of-fame/2025-inductees/">2025 class</a><a href="/qa/">Questions &amp; Answers</a></nav>'
 
 def listing(path, title, intro, rows, extra=''):
     body = f'<div class="detail-hero"><div class="detail-photo-container" style="height:210px"><div class="detail-photo-overlay"><h1 class="detail-name">{esc(title)}</h1></div></div></div><div class="detail-content"><div class="detail-narrative">{intro}</div>{NAV}{extra}<label for="archive-search">Find a name or year</label><input id="archive-search" class="archive-search" type="search" placeholder="Search names or years" aria-controls="archive-results"><p id="result-count" class="verified-note" aria-live="polite">{len(rows)} records</p><div id="archive-results">{rows_html(rows)}</div>{source_note()}</div><script>const input=document.getElementById("archive-search");input.addEventListener("input",()=>{{const q=input.value.toLowerCase().trim();let count=0;document.querySelectorAll(".archive-row").forEach(row=>{{row.hidden=!row.dataset.search.includes(q);if(!row.hidden)count++}});document.getElementById("result-count").textContent=count+" records";}});</script>'
@@ -151,9 +151,12 @@ def build():
         if p.exists(): p.unlink()
     write('_redirects','\n'.join(redirects)+'\n')
     update_home(hall,awards)
+    write_sitemap()
+    write('robots.txt','User-agent: *\nAllow: /\nSitemap: '+BASE+'/sitemap.xml\n')
+
+def write_sitemap():
     paths=sorted('/'+str(p.relative_to(ROOT)).removesuffix('index.html') for p in ROOT.rglob('index.html') if '.git' not in p.parts)
     write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+BASE+esc(p)+'</loc><lastmod>'+DATA['verified_on']+'</lastmod></url>' for p in paths)+'</urlset>\n')
-    write('robots.txt','User-agent: *\nAllow: /\nSitemap: '+BASE+'/sitemap.xml\n')
 
 def replace_section(s, marker, content):
     return re.sub(r'<!-- '+re.escape(marker)+r' -->.*?</section>',lambda m:'<!-- '+marker+' -->\n'+content,s,count=1,flags=re.S)
@@ -193,4 +196,6 @@ def update_home(hall,awards):
 
 if __name__=='__main__':
     build()
+    from build_qa import build_qa
+    build_qa()
     print(f'Built {sum(r["category"]!="award" for r in ROWS)} Hall of Fame records and {sum(r["category"]=="award" for r in ROWS)} Lifetime Achievement records.')
