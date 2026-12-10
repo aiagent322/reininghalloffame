@@ -14,6 +14,20 @@ from qa_content import QA, CATS, SRC
 ROOT = B.ROOT
 BASE = B.BASE
 CHECKED = 'December 10, 2026'
+VIDEOS = json.loads((ROOT / 'data/qa_videos.json').read_text(encoding='utf-8'))
+VIDEO_JS = '<script>document.querySelectorAll(".qa-video").forEach(b=>b.addEventListener("click",()=>{const f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.id+"?autoplay=1&rel=0";f.title=b.dataset.title;f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.loading="lazy";b.replaceWith(f)}));</script>'
+
+
+def videos_html(slug):
+    vids = [v for v in VIDEOS.get(slug, []) if v['status'] == 'approved']
+    if not vids:
+        return ''
+    cards = ''.join(
+        f'<div class="qa-video-card"><button type="button" class="qa-video" data-id="{v["id"]}" data-title="{B.esc(v["title"])}" aria-label="Play video: {B.esc(v["title"])}">'
+        f'<img src="https://i.ytimg.com/vi/{v["id"]}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="qa-play" aria-hidden="true">&#9654;</span></button>'
+        f'<p class="qa-video-title">{B.esc(v["title"])}<br><span>{B.esc(v["channel"])}</span></p></div>' for v in vids)
+    return ('<section class="detail-section" style="margin-top:24px"><h2 class="detail-section-title">Videos</h2>'
+            f'<div class="qa-videos">{cards}</div><p class="verified-note">Videos play from YouTube and belong to the channels named. This archive does not host or vouch for their content.</p></section>')
 SUFFIX = ' | Reining Hall of Fame'
 
 
@@ -49,9 +63,11 @@ def question_page(item, group):
         f'<div class="detail-content"><p class="qa-crumb"><a href="/qa/">Questions &amp; Answers</a> &rsaquo; <a href="/qa/{cat}/">{B.esc(CATS[cat][0])}</a></p>'
         f'<div class="detail-narrative"><p class="qa-short"><strong>{B.esc(short)}</strong></p>'
         + ''.join(f'<p>{p}</p>' for p in paras) + '</div>'
-        + sources_html(keys)
+        + videos_html(slug) + sources_html(keys)
         + f'<section class="detail-section" style="margin-top:24px"><h2 class="detail-section-title">More questions</h2><ul class="qa-related">{related}</ul></section>'
         + B.NAV + '</div>')
+    if VIDEOS.get(slug):
+        body = body + VIDEO_JS
     schema = {
         '@context': 'https://schema.org', '@type': 'FAQPage',
         'mainEntity': [{'@type': 'Question', 'name': question,
@@ -100,7 +116,7 @@ def records(groups):
                 'id': f'{c}/{slug}', 'category': CATS[c][0], 'slug': slug, 'url': f'{BASE}/{qa_url(c, slug)}',
                 'question': question, 'answer_short': short, 'answer_full': ' '.join(plain(p) for p in paras),
                 'sources': [{'title': SRC[k][0], 'url': SRC[k][1], 'type': 'nrha'} for k in keys],
-                'videos': []})
+                'videos': VIDEOS.get(slug, [])})
     return out
 
 

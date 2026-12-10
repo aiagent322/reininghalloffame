@@ -1,6 +1,6 @@
 {
  "site": "reininghalloffame.com",
- "count": 126,
+ "count": 149,
  "records": [
   {
    "id": "basics/what-is-the-nrha-hall-of-fame",
@@ -1640,7 +1640,22 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "cEuubrrN0iU",
+     "title": "Tim McQuay and Tom McCutcheon Interview",
+     "channel": "Bernie Traurig",
+     "status": "approved",
+     "fit": "interview (also McQuay)"
+    },
+    {
+     "id": "fBVQshKbCLI",
+     "title": "EP 34 TOM MCCUTCHEON",
+     "channel": "Tom McCutcheon's THE SHOW",
+     "status": "approved",
+     "fit": "interview, own show ep titled with his name"
+    }
+   ]
   },
   {
    "id": "profiles/who-is-bob-santagata",
@@ -1674,7 +1689,22 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "94CcO1GJ15g",
+     "title": "Americasnextgunmodel ridden by Casey Deary - 2013 NRHA Derby (Open Finals)",
+     "channel": "EquinePromotion.Com",
+     "status": "approved",
+     "fit": "2013 Derby finals run"
+    },
+    {
+     "id": "_JYEKxW2slQ",
+     "title": "AMERICASNEXTGUNMODEL - NRBC 2013 Finals",
+     "channel": "Deary Performance Horses",
+     "status": "approved",
+     "fit": "2013 NRBC finals run"
+    }
+   ]
   },
   {
    "id": "profiles/who-is-this-chicsdundreamin",
@@ -1759,7 +1789,22 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "h0VuGf0uSnY",
+     "title": "Jeff Petska",
+     "channel": "Up For Discussion with Kain Emmons",
+     "status": "approved",
+     "fit": "interview"
+    },
+    {
+     "id": "5M2jZ33KPXc",
+     "title": "Jeff Petska talks about Always A Dunit",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "talks about Always A Dunit"
+    }
+   ]
   },
   {
    "id": "profiles/who-is-larry-kasten",
@@ -1793,7 +1838,36 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "A5LIDLKwmno",
+     "title": "Dan Huss and Ms Dreamy at the AQHA World Show",
+     "channel": "Quarter Horse News",
+     "status": "approved",
+     "fit": "bridleless run, Quarter Horse News"
+    },
+    {
+     "id": "FeRiFqoGLG8",
+     "title": "NO BRIDLE and they did WHAT!!??",
+     "channel": "Official AQHA",
+     "status": "approved",
+     "fit": "bridleless run, AQHA"
+    },
+    {
+     "id": "SRW49eNw0vs",
+     "title": "Dan Huss – 2018 NRHA Horseman of the Year",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "2018 NRHA Horseman of the Year"
+    },
+    {
+     "id": "LUDbNWH-Nfk",
+     "title": "Dan Huss Bio.mpg",
+     "channel": "Infinite1023",
+     "status": "approved",
+     "fit": "bio"
+    }
+   ]
   },
   {
    "id": "profiles/who-is-duane-latimer",
@@ -1815,7 +1889,29 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "YghkGKcCkas",
+     "title": "(60) Duane Latimer",
+     "channel": "Tom McCutcheon's THE SHOW",
+     "status": "approved",
+     "fit": "interview"
+    },
+    {
+     "id": "E8ajecI863E",
+     "title": "EPISODE 2 _ THE SHOW _ DUANE LATIMER",
+     "channel": "Tom McCutcheon's THE SHOW",
+     "status": "approved",
+     "fit": "interview"
+    },
+    {
+     "id": "rHRhPOxY4SU",
+     "title": "Duane Latimer Gold Medalist at Aachen FEI World Equestiran Games.",
+     "channel": "Premier Choice Equine",
+     "status": "approved",
+     "fit": "WEG 2006 gold clip"
+    }
+   ]
   },
   {
    "id": "profiles/who-is-bill-horn",
@@ -1837,7 +1933,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "FcNq3X__mdA",
+     "title": "Bill Horn Shoot Out Highlights",
+     "channel": "Rex Wager",
+     "status": "approved",
+     "fit": "Shoot Out highlights (Rex Wager channel)"
+    }
+   ]
   },
   {
    "id": "profiles/who-is-tim-mcquay",
@@ -1859,7 +1963,36 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "cEuubrrN0iU",
+     "title": "Tim McQuay and Tom McCutcheon Interview",
+     "channel": "Bernie Traurig",
+     "status": "approved",
+     "fit": "interview (also McCutcheon)"
+    },
+    {
+     "id": "wvrbB9L3jAc",
+     "title": "Tim McQuay Interview",
+     "channel": "SmartPak",
+     "status": "approved",
+     "fit": "interview"
+    },
+    {
+     "id": "V9VHOA3gMBE",
+     "title": "The Ride with Cord McCoy: A visit with Reiner Tim McQuay at McQuay Stables",
+     "channel": "CowHorseProductions",
+     "status": "approved",
+     "fit": "feature visit"
+    },
+    {
+     "id": "zEQSmm6ViXQ",
+     "title": "The Legends Edition–Bob Loomis & Tim McQuay (EP 117)",
+     "channel": "Tom McCutcheon's THE SHOW",
+     "status": "approved",
+     "fit": "interview (also Loomis)"
+    }
+   ]
   },
   {
    "id": "profiles/who-is-shawn-flarida",
@@ -1881,7 +2014,36 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "V-yozJZuz_s",
+     "title": "The Rundown: Shawn Flarida | The Legendary 8 Million Dollar Rider",
+     "channel": "Suzanne Myers Performance Horses",
+     "status": "approved",
+     "fit": "interview"
+    },
+    {
+     "id": "OvCFqhYADPg",
+     "title": "Family, Legacy & Reining Through the Years with Shawn & Sam Flarida | Episode 128",
+     "channel": "Tom McCutcheon's THE SHOW",
+     "status": "approved",
+     "fit": "interview (with Sam Flarida)"
+    },
+    {
+     "id": "iOuj1CW2OxA",
+     "title": "CO Ep 33  The Show  -Shawn Flarida #2 all time rider  Lessons Learned TRFM & Spooks Gotta Whiz  2024",
+     "channel": "Cowboy Office ",
+     "status": "approved",
+     "fit": "interview"
+    },
+    {
+     "id": "3RHdpWdt6Ao",
+     "title": "Shawn Flarida 2011 NRHA Hall of Fame Induction speech",
+     "channel": "Sandbur Productions",
+     "status": "approved",
+     "fit": "HOF induction speech 2011"
+    }
+   ]
   },
   {
    "id": "profiles/who-is-mandy-mccutcheon",
@@ -1903,7 +2065,22 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "mm-QbPEmM1Y",
+     "title": "2011 NRHA HOF induction Mandy McCutcheon",
+     "channel": "Sandbur Productions",
+     "status": "approved",
+     "fit": "HOF induction 2011"
+    },
+    {
+     "id": "Xrc4HNLfG4o",
+     "title": "Horse of the West 2018 NRHA NON PRO DERBY Mandy McCutcheon interview",
+     "channel": "Horse Of The West tv",
+     "status": "approved",
+     "fit": "interview"
+    }
+   ]
   },
   {
    "id": "profiles/who-is-andrea-fappani",
@@ -1925,7 +2102,22 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "c71lN1hGdVQ",
+     "title": "Andrea Fappani - Uncut & Real Raw Podcast, Ep #31",
+     "channel": "Uncut & Real Raw With Clinton Anderson Podcast",
+     "status": "approved",
+     "fit": "interview (4h44m)"
+    },
+    {
+     "id": "ItmnWd_7sPY",
+     "title": "Andrea Fappani - Reining Legend",
+     "channel": "The power of Reining",
+     "status": "approved",
+     "fit": "feature 'Reining Legend'"
+    }
+   ]
   },
   {
    "id": "profiles/who-is-eleuterio-arcese",
@@ -2013,7 +2205,22 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "YEJWrgRVCm8",
+     "title": "Hollywood Dun It - 2012 American Quarter Horse Hall of Fame Inductee",
+     "channel": "Official AQHA",
+     "status": "approved",
+     "fit": "AQHA HOF 2012 feature"
+    },
+    {
+     "id": "5ZQsY7DUM68",
+     "title": "A Tribute To Hollywood Dun It.....",
+     "channel": "apharedeemer",
+     "status": "approved",
+     "fit": "tribute"
+    }
+   ]
   },
   {
    "id": "profiles/what-is-topsail-whiz-known-for",
@@ -2035,7 +2242,29 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "BqPmDiEEfCE",
+     "title": "Topsail Whiz",
+     "channel": "Official AQHA",
+     "status": "approved",
+     "fit": "AQHA feature"
+    },
+    {
+     "id": "BtKF4TOopO4",
+     "title": "Tribute to Topsail Whiz by Bob Loomis",
+     "channel": "Sandbur Productions",
+     "status": "approved",
+     "fit": "tribute by Bob Loomis"
+    },
+    {
+     "id": "6YWmG-FBVBg",
+     "title": "Topsail Whiz becomes the first NRHA 12 Million dollar sire",
+     "channel": "Horse Of The West tv",
+     "status": "approved",
+     "fit": "12 Million Dollar Sire news"
+    }
+   ]
   },
   {
    "id": "profiles/what-is-wimpys-little-chic-known-for",
@@ -2057,7 +2286,22 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "AYCmape68qQ",
+     "title": "shawn flarida wimpys little chic nrbc champions",
+     "channel": "michele flarida",
+     "status": "approved",
+     "fit": "NRBC champions run"
+    },
+    {
+     "id": "LJxE9LmoZF0",
+     "title": "2007 NRHA Futurity Championship Run ( Wimpys Little Chic)",
+     "channel": "LadyVproductions1",
+     "status": "approved",
+     "fit": "2007 Futurity run"
+    }
+   ]
   },
   {
    "id": "profiles/what-is-spooks-gotta-whiz-known-for",
@@ -2079,7 +2323,22 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "SYESiJaG9lA",
+     "title": "Spooks Gotta Whiz",
+     "channel": "Quarter Horse News",
+     "status": "approved",
+     "fit": "Quarter Horse News profile"
+    },
+    {
+     "id": "g5fuW2-D4AM",
+     "title": "Spooks Gotta Whiz, Horse Stars Hall of Fame Inductee",
+     "channel": "EQUUS Foundation",
+     "status": "approved",
+     "fit": "EQUUS Foundation Horse Stars HOF"
+    }
+   ]
   },
   {
    "id": "profiles/what-is-gunner-known-for",
@@ -2128,7 +2387,659 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "x8c716oHUN8",
+     "title": "Miss Tinseltown Tari",
+     "channel": "Tom McCutcheon Reining Horses",
+     "status": "approved",
+     "fit": "Miss Tinseltown, owner channel"
+    },
+    {
+     "id": "ddFDQhyWhss",
+     "title": "Visita a Sterling Ranch - Casa de Smart Spook y Ebony Shines",
+     "channel": "JURARAS",
+     "status": "approved",
+     "fit": "Ebony Shines visit"
+    }
+   ]
+  },
+  {
+   "id": "profiles/who-is-bob-loomis",
+   "category": "People and Horses",
+   "slug": "who-is-bob-loomis",
+   "url": "https://reininghalloffame.com/qa/profiles/who-is-bob-loomis/",
+   "question": "Who is Bob Loomis?",
+   "answer_short": "NRHA's roster lists Bob Loomis in the Hall of Fame class of 1992, in its people section. The NRHA pages read give no biography beyond that.",
+   "answer_full": "Read the full archive record: Bob Loomis. See also the 1992 class page. NRHA's roster does not carry a biography for this honoree, so the videos below are the added context. Their titles and channels come from YouTube.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame roster",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    }
+   ],
+   "videos": [
+    {
+     "id": "7IDibggmpwE",
+     "title": "In the Winners Circle: Bob Loomis",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "In the Winners Circle: Bob Loomis"
+    },
+    {
+     "id": "zEQSmm6ViXQ",
+     "title": "The Legends Edition–Bob Loomis & Tim McQuay (EP 117)",
+     "channel": "Tom McCutcheon's THE SHOW",
+     "status": "approved",
+     "fit": "Legends Edition with McQuay"
+    }
+   ]
+  },
+  {
+   "id": "profiles/who-is-mike-flarida",
+   "category": "People and Horses",
+   "slug": "who-is-mike-flarida",
+   "url": "https://reininghalloffame.com/qa/profiles/who-is-mike-flarida/",
+   "question": "Who is Mike Flarida?",
+   "answer_short": "NRHA's roster lists Mike Flarida in the Hall of Fame class of 2009, in its people section. The NRHA pages read give no biography beyond that.",
+   "answer_full": "NRHA's 2026 Lifetime Achievement announcement quotes him as an NRHA Hall of Famer speaking about Dan Huss. Read the full archive record: Mike Flarida. See also the 2009 class page. NRHA's roster does not carry a biography for this honoree, so the videos below are the added context. Their titles and channels come from YouTube.",
+   "sources": [
+    {
+     "title": "NRHA, Dan Huss and Duane Latimer Lifetime Achievement Award",
+     "url": "https://nrha.com/news/national-reining-horse-association-honors-dan-huss-and-duane-latimer-with-dale-wilkinson-lifetime-achievement-award/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Hall of Fame roster",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    }
+   ],
+   "videos": [
+    {
+     "id": "TiPsqRpbpwc",
+     "title": "Custom Crome and Mike Flarida 1993 NRHA Open Futurity Champions",
+     "channel": "Sarah Flarida",
+     "status": "approved",
+     "fit": "Custom Crome & Mike Flarida 1993 Futurity"
+    }
+   ]
+  },
+  {
+   "id": "profiles/who-is-carol-rose",
+   "category": "People and Horses",
+   "slug": "who-is-carol-rose",
+   "url": "https://reininghalloffame.com/qa/profiles/who-is-carol-rose/",
+   "question": "Who is Carol Rose?",
+   "answer_short": "NRHA's roster lists Carol Rose in the Hall of Fame class of 2017, in its people section. The NRHA pages read give no biography beyond that.",
+   "answer_full": "Read the full archive record: Carol Rose. See also the 2017 class page. NRHA's roster does not carry a biography for this honoree, so the videos below are the added context. Their titles and channels come from YouTube.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame roster",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    }
+   ],
+   "videos": [
+    {
+     "id": "WIn-sF0FyUI",
+     "title": "Carol Rose NRHA Hall Of Fame Induction",
+     "channel": "crpublishing",
+     "status": "approved",
+     "fit": "NRHA HOF induction"
+    }
+   ]
+  },
+  {
+   "id": "profiles/who-is-terry-thompson",
+   "category": "People and Horses",
+   "slug": "who-is-terry-thompson",
+   "url": "https://reininghalloffame.com/qa/profiles/who-is-terry-thompson/",
+   "question": "Who is Terry Thompson?",
+   "answer_short": "NRHA's roster lists Terry Thompson in the Hall of Fame class of 2015, in its people section. The NRHA pages read give no biography beyond that.",
+   "answer_full": "Read the full archive record: Terry Thompson. See also the 2015 class page. NRHA's roster does not carry a biography for this honoree, so the videos below are the added context. Their titles and channels come from YouTube.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame roster",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    }
+   ],
+   "videos": [
+    {
+     "id": "9sp2mxuPh7I",
+     "title": "Terry Thompson Induction into NRHA Hall of Fame 2015",
+     "channel": "Ginny Graves",
+     "status": "approved",
+     "fit": "HOF induction 2015"
+    },
+    {
+     "id": "qz8tWTFUO1k",
+     "title": "Terry Thompson speech - Induction into NRHA Hall of Fame - 6/20/2015 OKC",
+     "channel": "Ginny Graves",
+     "status": "approved",
+     "fit": "HOF induction speech 2015"
+    }
+   ]
+  },
+  {
+   "id": "profiles/who-is-clark-bradley",
+   "category": "People and Horses",
+   "slug": "who-is-clark-bradley",
+   "url": "https://reininghalloffame.com/qa/profiles/who-is-clark-bradley/",
+   "question": "Who is Clark Bradley?",
+   "answer_short": "NRHA's roster lists Clark Bradley in the Hall of Fame class of 1994, in its people section. The NRHA pages read give no biography beyond that.",
+   "answer_full": "Read the full archive record: Clark Bradley. See also the 1994 class page. NRHA's roster does not carry a biography for this honoree, so the videos below are the added context. Their titles and channels come from YouTube.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame roster",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    }
+   ],
+   "videos": [
+    {
+     "id": "bObbGREyLPE",
+     "title": "Clark Bradley: NRHA Hall of Fame Inductee, 2x NRHA Futurity Winner, AQHA and NRHA Judge",
+     "channel": "HorseAday",
+     "status": "approved",
+     "fit": "HOF inductee profile"
+    }
+   ]
+  },
+  {
+   "id": "profiles/who-is-carol-trimmer",
+   "category": "People and Horses",
+   "slug": "who-is-carol-trimmer",
+   "url": "https://reininghalloffame.com/qa/profiles/who-is-carol-trimmer/",
+   "question": "Who is Carol Trimmer?",
+   "answer_short": "NRHA's roster lists Carol Trimmer in the Hall of Fame class of 2013, in its people section. The NRHA pages read give no biography beyond that.",
+   "answer_full": "Read the full archive record: Carol Trimmer. See also the 2013 class page. NRHA's roster does not carry a biography for this honoree, so the videos below are the added context. Their titles and channels come from YouTube.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame roster",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    }
+   ],
+   "videos": [
+    {
+     "id": "Hd2-jqP-6Mg",
+     "title": "Carol Trimmer NRHA Hall of Fame",
+     "channel": "Horse Of The West tv",
+     "status": "approved",
+     "fit": "NRHA Hall of Fame"
+    }
+   ]
+  },
+  {
+   "id": "profiles/who-is-dell-hendricks",
+   "category": "People and Horses",
+   "slug": "who-is-dell-hendricks",
+   "url": "https://reininghalloffame.com/qa/profiles/who-is-dell-hendricks/",
+   "question": "Who is Dell Hendricks?",
+   "answer_short": "NRHA's roster lists Dell Hendricks in the Hall of Fame class of 2023, in its people section. The NRHA pages read give no biography beyond that.",
+   "answer_full": "Read the full archive record: Dell Hendricks. See also the 2023 class page. NRHA's roster does not carry a biography for this honoree, so the videos below are the added context. Their titles and channels come from YouTube.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame roster",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    }
+   ],
+   "videos": [
+    {
+     "id": "dkxp2vC_jsk",
+     "title": "2018 NRHA Futurity Raw Interviews DELL HENDRICKS",
+     "channel": "Horse Of The West tv",
+     "status": "approved",
+     "fit": "2018 Futurity raw interview"
+    }
+   ]
+  },
+  {
+   "id": "profiles/who-is-jose-vazquez",
+   "category": "People and Horses",
+   "slug": "who-is-jose-vazquez",
+   "url": "https://reininghalloffame.com/qa/profiles/who-is-jose-vazquez/",
+   "question": "Who is Jose Vazquez?",
+   "answer_short": "NRHA's roster lists Jose Vazquez in the Hall of Fame class of 2021, in its people section. The NRHA pages read give no biography beyond that.",
+   "answer_full": "Read the full archive record: Jose Vazquez. See also the 2021 class page. NRHA's roster does not carry a biography for this honoree, so the videos below are the added context. Their titles and channels come from YouTube.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame roster",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    }
+   ],
+   "videos": [
+    {
+     "id": "qZ4NcvFBnys",
+     "title": "Horse of the West 2018 NRHA NON PRO DERBY interview Jose Vazquez",
+     "channel": "Horse Of The West tv",
+     "status": "approved",
+     "fit": "2018 Non Pro Derby interview"
+    }
+   ]
+  },
+  {
+   "id": "profiles/who-is-vaughn-zimmerman",
+   "category": "People and Horses",
+   "slug": "who-is-vaughn-zimmerman",
+   "url": "https://reininghalloffame.com/qa/profiles/who-is-vaughn-zimmerman/",
+   "question": "Who is Vaughn Zimmerman?",
+   "answer_short": "NRHA's roster lists Vaughn Zimmerman in the Hall of Fame class of 2018, in its people section. The NRHA pages read give no biography beyond that.",
+   "answer_full": "Read the full archive record: Vaughn Zimmerman. See also the 2018 class page. NRHA's roster does not carry a biography for this honoree, so the videos below are the added context. Their titles and channels come from YouTube.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame roster",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    }
+   ],
+   "videos": [
+    {
+     "id": "U6XDVLJnUCo",
+     "title": "NRHA Futurity – Vaughn Zimmerman – 2018 NRHA Hall of Fame Inductee",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "2018 HOF inductee"
+    }
+   ]
+  },
+  {
+   "id": "profiles/who-is-bill-bradley",
+   "category": "People and Horses",
+   "slug": "who-is-bill-bradley",
+   "url": "https://reininghalloffame.com/qa/profiles/who-is-bill-bradley/",
+   "question": "Who is Bill Bradley?",
+   "answer_short": "NRHA's roster lists Bill Bradley in the Hall of Fame class of 2018, in its people section. The NRHA pages read give no biography beyond that.",
+   "answer_full": "Read the full archive record: Bill Bradley. See also the 2018 class page. NRHA's roster does not carry a biography for this honoree, so the videos below are the added context. Their titles and channels come from YouTube.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame roster",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    }
+   ],
+   "videos": [
+    {
+     "id": "yzxuS8Abkzw",
+     "title": "2018 NRHA Futurity – Boo Bradley – NRHA Hall of Fame",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "2018 HOF (Boo Bradley)"
+    }
+   ]
+  },
+  {
+   "id": "profiles/who-is-jack-brainard",
+   "category": "People and Horses",
+   "slug": "who-is-jack-brainard",
+   "url": "https://reininghalloffame.com/qa/profiles/who-is-jack-brainard/",
+   "question": "Who is Jack Brainard?",
+   "answer_short": "NRHA's roster lists Jack Brainard in the Hall of Fame class of 2010, in its people section. The NRHA pages read give no biography beyond that.",
+   "answer_full": "Read the full archive record: Jack Brainard. See also the 2010 class page. NRHA's roster does not carry a biography for this honoree, so the videos below are the added context. Their titles and channels come from YouTube.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame roster",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    }
+   ],
+   "videos": [
+    {
+     "id": "lyfmtC-UOwk",
+     "title": "Favorite interviews featuring Trainer Jack Brainard in his 90's show",
+     "channel": "SpeakingofHorses",
+     "status": "approved",
+     "fit": "interviews featuring him"
+    }
+   ]
+  },
+  {
+   "id": "profiles/who-is-john-snobelen",
+   "category": "People and Horses",
+   "slug": "who-is-john-snobelen",
+   "url": "https://reininghalloffame.com/qa/profiles/who-is-john-snobelen/",
+   "question": "Who is John Snobelen?",
+   "answer_short": "NRHA's roster lists John Snobelen in the Hall of Fame class of 1994, in its people section. The NRHA pages read give no biography beyond that.",
+   "answer_full": "Read the full archive record: John Snobelen. See also the 1994 class page. NRHA's roster does not carry a biography for this honoree, so the videos below are the added context. Their titles and channels come from YouTube.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame roster",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    }
+   ],
+   "videos": [
+    {
+     "id": "QDweWgabvOM",
+     "title": "Ep 25: 1985 - Reining Looks Back To Move Forward with John Snobelen NRHA Hall of Fame Member",
+     "channel": "Cowboy Office ",
+     "status": "approved",
+     "fit": "Cowboy Office ep, NRHA HOF member"
+    }
+   ]
+  },
+  {
+   "id": "profiles/who-is-roberto-cuoghi",
+   "category": "People and Horses",
+   "slug": "who-is-roberto-cuoghi",
+   "url": "https://reininghalloffame.com/qa/profiles/who-is-roberto-cuoghi/",
+   "question": "Who is Roberto Cuoghi?",
+   "answer_short": "NRHA's roster lists Roberto Cuoghi in the Hall of Fame class of 2019, in its people section. The NRHA pages read give no biography beyond that.",
+   "answer_full": "Read the full archive record: Roberto Cuoghi. See also the 2019 class page. NRHA's roster does not carry a biography for this honoree, so the videos below are the added context. Their titles and channels come from YouTube.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame roster",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    }
+   ],
+   "videos": [
+    {
+     "id": "A45pdv4YtJk",
+     "title": "REINING - Interview to Roberto Cuoghi Owner of MASTER SNAPPE",
+     "channel": "Maurizio Di Simone",
+     "status": "approved",
+     "fit": "interview, owner of Master Snapper"
+    }
+   ]
+  },
+  {
+   "id": "profiles/who-is-colleen-mcquay",
+   "category": "People and Horses",
+   "slug": "who-is-colleen-mcquay",
+   "url": "https://reininghalloffame.com/qa/profiles/who-is-colleen-mcquay/",
+   "question": "Who is Colleen McQuay?",
+   "answer_short": "NRHA's roster lists Colleen McQuay in the Hall of Fame class of 2014, in its people section. The NRHA pages read give no biography beyond that.",
+   "answer_full": "Read the full archive record: Colleen McQuay. See also the 2014 class page. NRHA's roster does not carry a biography for this honoree, so the videos below are the added context. Their titles and channels come from YouTube.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame roster",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    }
+   ],
+   "videos": [
+    {
+     "id": "vxD9-9uxVfo",
+     "title": "Colleen McQuay – Reining to Hunter Jumper",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "Reining to Hunter Jumper"
+    }
+   ]
+  },
+  {
+   "id": "profiles/what-is-shining-spark-known-for",
+   "category": "People and Horses",
+   "slug": "what-is-shining-spark-known-for",
+   "url": "https://reininghalloffame.com/qa/profiles/what-is-shining-spark-known-for/",
+   "question": "What is Shining Spark known for?",
+   "answer_short": "NRHA's roster lists Shining Spark in the Hall of Fame class of 2011, in its horse section. The NRHA pages read give no biography beyond that.",
+   "answer_full": "Read the full archive record: Shining Spark. See also the 2011 class page. NRHA's roster does not carry a biography for this honoree, so the videos below are the added context. Their titles and channels come from YouTube.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame roster",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    }
+   ],
+   "videos": [
+    {
+     "id": "9ibRlIsL6ng",
+     "title": "2011 NRHA Hall of Fame induction Shining Spark",
+     "channel": "Sandbur Productions",
+     "status": "approved",
+     "fit": "2011 HOF induction"
+    },
+    {
+     "id": "n8kKrli9gQM",
+     "title": "Shining Spark - 2011 NRHA Hall of Fame Induction, part 1",
+     "channel": "carolroseranch",
+     "status": "approved",
+     "fit": "2011 HOF induction pt 1"
+    },
+    {
+     "id": "AUnyhRR0O-8",
+     "title": "Shining Spark - NRHA Hall of Fame Induction, part 2",
+     "channel": "carolroseranch",
+     "status": "approved",
+     "fit": "2011 HOF induction pt 2"
+    },
+    {
+     "id": "6IDfWLluW7s",
+     "title": "Carol Rose Ranch Video - Shining Spark",
+     "channel": "carolroseranch",
+     "status": "approved",
+     "fit": "Carol Rose Ranch video"
+    }
+   ]
+  },
+  {
+   "id": "profiles/what-is-wimpys-little-step-known-for",
+   "category": "People and Horses",
+   "slug": "what-is-wimpys-little-step-known-for",
+   "url": "https://reininghalloffame.com/qa/profiles/what-is-wimpys-little-step-known-for/",
+   "question": "What is Wimpys Little Step known for?",
+   "answer_short": "NRHA's roster lists Wimpys Little Step in the Hall of Fame class of 2011, in its horse section. The NRHA pages read give no biography beyond that.",
+   "answer_full": "NRHA's milestones list him as the youngest Two Million Dollar Sire to date (2010), the youngest Four Million Dollar Sire (2012) and NRHA's newest Five Million Dollar Sire (2013). Read the full archive record: Wimpys Little Step. See also the 2011 class page. NRHA's roster does not carry a biography for this honoree, so the videos below are the added context. Their titles and channels come from YouTube.",
+   "sources": [
+    {
+     "title": "NRHA, Milestones",
+     "url": "https://nrha.com/milestones/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Hall of Fame roster",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    }
+   ],
+   "videos": [
+    {
+     "id": "kCW1IuVZ3h8",
+     "title": "2011 NRHA Hall of Fame induction Wimpys Little Step",
+     "channel": "Sandbur Productions",
+     "status": "approved",
+     "fit": "2011 HOF induction"
+    }
+   ]
+  },
+  {
+   "id": "profiles/what-is-dun-it-for-chex-known-for",
+   "category": "People and Horses",
+   "slug": "what-is-dun-it-for-chex-known-for",
+   "url": "https://reininghalloffame.com/qa/profiles/what-is-dun-it-for-chex-known-for/",
+   "question": "What is Dun It For Chex known for?",
+   "answer_short": "NRHA's roster lists Dun It For Chex in the Hall of Fame class of 2018, in its horse section. The NRHA pages read give no biography beyond that.",
+   "answer_full": "Read the full archive record: Dun It For Chex. See also the 2018 class page. NRHA's roster does not carry a biography for this honoree, so the videos below are the added context. Their titles and channels come from YouTube.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame roster",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    }
+   ],
+   "videos": [
+    {
+     "id": "-Me3iWO68R4",
+     "title": "NRHA 2018 HOF Inductee Dun It For Chex",
+     "channel": "Horse Of The West tv",
+     "status": "approved",
+     "fit": "2018 HOF inductee"
+    }
+   ]
+  },
+  {
+   "id": "profiles/what-is-snip-o-gun-known-for",
+   "category": "People and Horses",
+   "slug": "what-is-snip-o-gun-known-for",
+   "url": "https://reininghalloffame.com/qa/profiles/what-is-snip-o-gun-known-for/",
+   "question": "What is Snip O Gun known for?",
+   "answer_short": "NRHA's roster lists Snip O Gun in the Hall of Fame class of 2019, in its horse section. The NRHA pages read give no biography beyond that.",
+   "answer_full": "Read the full archive record: Snip O Gun. See also the 2019 class page. NRHA's roster does not carry a biography for this honoree, so the videos below are the added context. Their titles and channels come from YouTube.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame roster",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    }
+   ],
+   "videos": [
+    {
+     "id": "VW_mVPJLzg8",
+     "title": "2019 NRHA Hall Of Fame Inductee Snip O Gun",
+     "channel": "Horse Of The West tv",
+     "status": "approved",
+     "fit": "2019 HOF inductee"
+    }
+   ]
+  },
+  {
+   "id": "profiles/what-is-smart-chic-olena-known-for",
+   "category": "People and Horses",
+   "slug": "what-is-smart-chic-olena-known-for",
+   "url": "https://reininghalloffame.com/qa/profiles/what-is-smart-chic-olena-known-for/",
+   "question": "What is Smart Chic Olena known for?",
+   "answer_short": "NRHA's roster lists Smart Chic Olena in the Hall of Fame class of 2004, in its horse section. The NRHA pages read give no biography beyond that.",
+   "answer_full": "Read the full archive record: Smart Chic Olena. See also the 2004 class page. NRHA's roster does not carry a biography for this honoree, so the videos below are the added context. Their titles and channels come from YouTube.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame roster",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    }
+   ],
+   "videos": [
+    {
+     "id": "Nf4FzL-JgIc",
+     "title": "Smart Chic Olena",
+     "channel": "Official AQHA",
+     "status": "approved",
+     "fit": "AQHA feature"
+    },
+    {
+     "id": "VV730OzrRno",
+     "title": "A Tribute to Smart Chic Olena",
+     "channel": "qtrhorseluvr",
+     "status": "approved",
+     "fit": "tribute"
+    }
+   ]
+  },
+  {
+   "id": "profiles/what-is-mr-gun-smoke-known-for",
+   "category": "People and Horses",
+   "slug": "what-is-mr-gun-smoke-known-for",
+   "url": "https://reininghalloffame.com/qa/profiles/what-is-mr-gun-smoke-known-for/",
+   "question": "What is Mr Gun Smoke known for?",
+   "answer_short": "NRHA's roster lists Mr Gun Smoke in the Hall of Fame class of 2008, in its horse section. The NRHA pages read give no biography beyond that.",
+   "answer_full": "Read the full archive record: Mr Gun Smoke. See also the 2008 class page. NRHA's roster does not carry a biography for this honoree, so the videos below are the added context. Their titles and channels come from YouTube.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame roster",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    }
+   ],
+   "videos": [
+    {
+     "id": "YeyVJKdgtas",
+     "title": "Mr Gun Smoke",
+     "channel": "Official AQHA",
+     "status": "approved",
+     "fit": "AQHA feature"
+    }
+   ]
+  },
+  {
+   "id": "profiles/what-is-smart-spook-known-for",
+   "category": "People and Horses",
+   "slug": "what-is-smart-spook-known-for",
+   "url": "https://reininghalloffame.com/qa/profiles/what-is-smart-spook-known-for/",
+   "question": "What is Smart Spook known for?",
+   "answer_short": "NRHA's roster lists Smart Spook in the Hall of Fame class of 2015, in its horse section. The NRHA pages read give no biography beyond that.",
+   "answer_full": "Read the full archive record: Smart Spook. See also the 2015 class page. NRHA's roster does not carry a biography for this honoree, so the videos below are the added context. Their titles and channels come from YouTube.",
+   "sources": [
+    {
+     "title": "NRHA, Hall of Fame roster",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    }
+   ],
+   "videos": [
+    {
+     "id": "e7YDg75S0sg",
+     "title": "Million Dollar Sire - Smart Spook",
+     "channel": "Sterling Ranch",
+     "status": "approved",
+     "fit": "Million Dollar Sire feature"
+    }
+   ]
+  },
+  {
+   "id": "profiles/what-is-custom-crome-known-for",
+   "category": "People and Horses",
+   "slug": "what-is-custom-crome-known-for",
+   "url": "https://reininghalloffame.com/qa/profiles/what-is-custom-crome-known-for/",
+   "question": "What is Custom Crome known for?",
+   "answer_short": "NRHA's roster lists Custom Crome in the Hall of Fame class of 2009, in its horse section. The NRHA pages read give no biography beyond that.",
+   "answer_full": "NRHA's 2025 announcement names Custom Crome as the sire of 2025 inductee Best Stop. Read the full archive record: Custom Crome. See also the 2009 class page. NRHA's roster does not carry a biography for this honoree, so the videos below are the added context. Their titles and channels come from YouTube.",
+   "sources": [
+    {
+     "title": "NRHA, 2025 Hall of Fame inductees and Lifetime Achievement honorees",
+     "url": "https://nrha.com/news/national-reining-horse-association-announces-2025-hall-of-fame-inductees-and-dale-wilkinson-lifetime-achievement-award-honorees/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Hall of Fame roster",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    }
+   ],
+   "videos": [
+    {
+     "id": "TiPsqRpbpwc",
+     "title": "Custom Crome and Mike Flarida 1993 NRHA Open Futurity Champions",
+     "channel": "Sarah Flarida",
+     "status": "approved",
+     "fit": "1993 Futurity champions"
+    }
+   ]
+  },
+  {
+   "id": "profiles/what-is-magnum-chic-dream-known-for",
+   "category": "People and Horses",
+   "slug": "what-is-magnum-chic-dream-known-for",
+   "url": "https://reininghalloffame.com/qa/profiles/what-is-magnum-chic-dream-known-for/",
+   "question": "What is Magnum Chic Dream known for?",
+   "answer_short": "NRHA's roster lists Magnum Chic Dream in the Hall of Fame class of 2016, in its horse section. The NRHA pages read give no biography beyond that.",
+   "answer_full": "NRHA's 2026 announcement lists Magnum Chic Dream as the sire of Belissimo, an NRHA Futurity Champion, and of 2026 inductee This Chicsdundreamin. Read the full archive record: Magnum Chic Dream. See also the 2016 class page. NRHA's roster does not carry a biography for this honoree, so the videos below are the added context. Their titles and channels come from YouTube.",
+   "sources": [
+    {
+     "title": "NRHA, 2026 Hall of Fame inductees",
+     "url": "https://nrha.com/news/national-reining-horse-association-announces-2026-hall-of-fame-inductees/",
+     "type": "nrha"
+    },
+    {
+     "title": "NRHA, Hall of Fame roster",
+     "url": "https://nrha.com/hall-fame/",
+     "type": "nrha"
+    }
+   ],
+   "videos": [
+    {
+     "id": "sp487hTeUDk",
+     "title": "Magnum Chic Dream, NRHA 2 MIllion Dollar Sire",
+     "channel": "Infinite1023",
+     "status": "approved",
+     "fit": "2 Million Dollar Sire"
+    }
+   ]
   },
   {
    "id": "history/when-was-the-nrha-formed",
@@ -2167,7 +3078,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "KeVs91POk1A",
+     "title": "2017 NRHA History for FUTURITY",
+     "channel": "Horse Of The West tv",
+     "status": "approved",
+     "fit": "2017 NRHA history for Futurity"
+    }
+   ]
   },
   {
    "id": "history/when-did-the-futurity-move-to-oklahoma-city",
@@ -2369,7 +3288,15 @@
      "type": "nrha"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "6JQ7oOYSIjI",
+     "title": "NRHA Futurity event celebrates 60 years",
+     "channel": "KOCO 5 News",
+     "status": "approved",
+     "fit": "NRHA Futurity 60 years, KOCO"
+    }
+   ]
   },
   {
    "id": "history/how-large-is-the-futurity-purse",

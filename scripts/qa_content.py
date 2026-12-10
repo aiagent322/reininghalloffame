@@ -505,3 +505,39 @@ q('history', 'what-judging-change-came-in-1985', 'How did NRHA judging change in
   "NRHA's milestones say a new judging system began in 1985, scoring maneuvers rather than assessing the overall run. The Derby also moved to St. Paul that year.",
   ["The Derby moved to St. Paul, Minnesota, the same year, and the milestones list the Hall of Fame's establishment in 1986.",
    "The milestones entry gives no further detail on the scoring."], ['mile'])
+
+# ------------------------------------------------------------------ added with videos: honorees with roster facts only
+_NEW_PEOPLE = ["Bob Loomis", "Mike Flarida", "Carol Rose", "Terry Thompson", "Clark Bradley", "Carol Trimmer", "Dell Hendricks", "Jose Vazquez",
+               "Vaughn Zimmerman", "Bill Bradley", "Jack Brainard", "John Snobelen", "Roberto Cuoghi", "Colleen McQuay"]
+_NEW_HORSES = ["Shining Spark", "Wimpys Little Step", "Dun It For Chex", "Snip O Gun", "Smart Chic Olena", "Mr Gun Smoke", "Smart Spook", "Custom Crome", "Magnum Chic Dream"]
+_EXTRA = {
+ 'Wimpys Little Step': "NRHA's milestones list him as the youngest Two Million Dollar Sire to date (2010), the youngest Four Million Dollar Sire (2012) and NRHA's newest Five Million Dollar Sire (2013).",
+ 'Custom Crome': "NRHA's 2025 announcement names Custom Crome as the sire of 2025 inductee Best Stop.",
+ 'Magnum Chic Dream': "NRHA's 2026 announcement lists Magnum Chic Dream as the sire of Belissimo, an NRHA Futurity Champion, and of 2026 inductee This Chicsdundreamin.",
+ 'Mike Flarida': "NRHA's 2026 Lifetime Achievement announcement quotes him as an NRHA Hall of Famer speaking about Dan Huss.",
+}
+_EXTRA_KEYS = {'Wimpys Little Step': ['mile'], 'Custom Crome': ['hof25'], 'Magnum Chic Dream': ['hof26'], 'Mike Flarida': ['award26']}
+def _slugify(n):
+    import re
+    return re.sub(r'[^a-z0-9]+', '-', n.lower()).strip('-')
+def _new_q(name, horse):
+    r = row(name, 'horse' if horse else 'person')
+    sec = 'horse' if horse else 'people'
+    cands = [
+      "NRHA's roster lists %s in the Hall of Fame class of %d, in its %s section. The NRHA pages read give no biography beyond that." % (name, r['year'], sec),
+      "NRHA's roster lists %s in the %d Hall of Fame class, in its %s section. The NRHA pages read give no further biography." % (name, r['year'], sec),
+      "NRHA's roster lists %s in the %d Hall of Fame class, %s section. This site adds nothing the NRHA pages read do not state." % (name, r['year'], sec),
+      "NRHA's roster lists %s in the Hall of Fame class of %d, in its %s section. This site adds nothing the NRHA pages read do not state." % (name, r['year'], sec),
+    ]
+    short = next((c for c in cands if 120 <= len(c) <= 160), None)
+    assert short, (name, [len(c) for c in cands])
+    paras = ["Read the full archive record: %s. See also the <a href=\"/hall-of-fame/%d-inductees/\">%d class page</a>." % (A(name, 'horse' if horse else 'person'), r['year'], r['year'])]
+    keys = ['roster']
+    if name in _EXTRA:
+        paras.insert(0, _EXTRA[name]); keys = _EXTRA_KEYS[name] + keys
+    paras.append("NRHA's roster does not carry a biography for this honoree, so the videos below are the added context. Their titles and channels come from YouTube.")
+    if horse:
+        return ('profiles', 'what-is-%s-known-for' % _slugify(name), 'What is %s known for?' % name, name, short, paras, keys)
+    return ('profiles', 'who-is-%s' % _slugify(name), 'Who is %s?' % name, 'Who Is %s' % name, short, paras, keys)
+for _n in _NEW_PEOPLE: QA.append(_new_q(_n, False))
+for _n in _NEW_HORSES: QA.append(_new_q(_n, True))
